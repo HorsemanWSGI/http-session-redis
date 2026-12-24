@@ -31,7 +31,8 @@ dynamic = ["readme"]
 [project.optional-dependencies]
 test = [
     "pytest",
-    "pytest-redis >= 2.0",
+    "fakeredis",
+    "freezegun",
 ]
 
 [project.urls]

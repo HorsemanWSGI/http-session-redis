@@ -1,7 +1,7 @@
 Changelog
 =========
 
-0.2 (unreleased)
+0.2 (2026-12-24)
 ----------------
 
   - Requires Python 3.11 or newer and ``http_session`` 0.3 or newer.
